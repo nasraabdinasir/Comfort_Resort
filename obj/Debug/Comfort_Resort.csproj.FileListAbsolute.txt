@@ -1,0 +1,15 @@
+C:\Users\HP\OneDrive\Desktop\C#\Comfort_Resort\Comfort_Resort\bin\Debug\Comfort_Resort.exe.config
+C:\Users\HP\OneDrive\Desktop\C#\Comfort_Resort\Comfort_Resort\bin\Debug\Comfort_Resort.exe
+C:\Users\HP\OneDrive\Desktop\C#\Comfort_Resort\Comfort_Resort\bin\Debug\Comfort_Resort.pdb
+C:\Users\HP\OneDrive\Desktop\C#\Comfort_Resort\Comfort_Resort\obj\Debug\Comfort_Resort.csproj.AssemblyReference.cache
+C:\Users\HP\OneDrive\Desktop\C#\Comfort_Resort\Comfort_Resort\obj\Debug\Comfort_Resort.csproj.SuggestedBindingRedirects.cache
+C:\Users\HP\OneDrive\Desktop\C#\Comfort_Resort\Comfort_Resort\obj\Debug\Comfort_Resort.home_form.resources
+C:\Users\HP\OneDrive\Desktop\C#\Comfort_Resort\Comfort_Resort\obj\Debug\Comfort_Resort.admin_form.resources
+C:\Users\HP\OneDrive\Desktop\C#\Comfort_Resort\Comfort_Resort\obj\Debug\Comfort_Resort.Properties.Resources.resources
+C:\Users\HP\OneDrive\Desktop\C#\Comfort_Resort\Comfort_Resort\obj\Debug\Comfort_Resort.csproj.GenerateResource.cache
+C:\Users\HP\OneDrive\Desktop\C#\Comfort_Resort\Comfort_Resort\obj\Debug\Comfort_Resort.csproj.CoreCompileInputs.cache
+C:\Users\HP\OneDrive\Desktop\C#\Comfort_Resort\Comfort_Resort\obj\Debug\Comfort_Resort.exe
+C:\Users\HP\OneDrive\Desktop\C#\Comfort_Resort\Comfort_Resort\obj\Debug\Comfort_Resort.pdb
+C:\Users\HP\OneDrive\Desktop\C#\Comfort_Resort\Comfort_Resort\obj\Debug\Comfort_Resort.Client_Registration.resources
+C:\Users\HP\OneDrive\Desktop\C#\Comfort_Resort\Comfort_Resort\obj\Debug\Comfort_Resort.Booking.resources
+C:\Users\HP\OneDrive\Desktop\C#\Comfort_Resort\Comfort_Resort\obj\Debug\Comfort_Resort.Review.resources
